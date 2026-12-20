@@ -53,12 +53,15 @@ Run the implant on the target (or another terminal for testing):
 ```
 
 Back on the server:
+<img width="1227" height="997" alt="quic_poc04_first" src="https://github.com/user-attachments/assets/6380a4b1-4729-4ef3-a230-ed111b85fb36" />
 
 
 Also the reconnect feature
+<img width="1904" height="802" alt="quic_poc06_second" src="https://github.com/user-attachments/assets/e420d3ee-58ea-41d2-bf26-f8ba5c80f1cc" />
 
 
 ### WireShark
+<img width="1919" height="1007" alt="quic_wireshark_01" src="https://github.com/user-attachments/assets/8717807d-a36c-4984-a6f9-b0698c3167f5" />
 
 
 
