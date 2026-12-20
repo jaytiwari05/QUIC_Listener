@@ -135,8 +135,6 @@ This is a learning project, not a production tool.
 
 - Single stream per session (multiplexing is in the protocol but not wired up yet)
 - No application-layer encryption beyond TLS (AES-GCM envelope planned)
-- No persistence on the target
-- No proxy or port forwarding
 - File paths with spaces won't work in upload/download commands
 - Server tracks download state globally, so one download at a time
 
